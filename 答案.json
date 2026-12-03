@@ -88,7 +88,7 @@
     },
     {
       "题号": "M022-S007",
-      "查询语句": "country=\"JP\" && app=\"HIKVISION-摄像头\""
+      "查询语句": "country=\"JP\" && app=\"HIKVISION-视频监控\""
     },
     {
       "题号": "M023-S002",
@@ -152,7 +152,7 @@
     },
     {
       "题号": "M038-S009",
-      "查询语句": "cert.domain=\"adobe.com\""
+      "查询语句": "cert=\"adobe.com\""
     },
     {
       "题号": "M039-S001",
@@ -168,7 +168,7 @@
     },
     {
       "题号": "M042-S003",
-      "查询语句": "(cert.subject.cn=\"example.com\" || cert.domain=\"example.com\")"
+      "查询语句": "(cert.subject.cn=\"example.com\" || cert=\"example.com\")"
     },
     {
       "题号": "M043-S004",
@@ -288,7 +288,7 @@
     },
     {
       "题号": "M072-S008",
-      "查询语句": "host*=\"*.edu.ar\" && (port=\"80\" || port=\"443\") && server!=\"Nginx\" && app!=\"WAF\""
+      "查询语句": "host*=\"*.edu.ar\" && (port=\"80\" || port=\"443\") && server!=\"Nginx\" && server!=\"WAF\""
     },
     {
       "题号": "M073-S003",
@@ -328,7 +328,7 @@
     },
     {
       "题号": "M082-S001",
-      "查询语句": "(domain=\"kuaihuoyun.com\" || cert.domain=\"kuaihuoyun.com\" || domain=\"wlhyos.cn\" || cert.domain=\"wlhyos.cn\" || domain=\"wlhyos.com\" || cert.domain=\"wlhyos.com\" || domain=\"56ctms.com\" || cert.domain=\"56ctms.com\" || domain=\"xiaokuaikeji.com\" || cert.domain=\"xiaokuaikeji.com\" || domain=\"zhihuiwuliu.org.cn\" || cert.domain=\"zhihuiwuliu.org.cn\") && cert.is_match=true && cert.is_valid=true && cert.not_after.after=\"2024-01-01 00:00:00\" && cert.not_after.before=\"2026-08-30 18:17:49\""
+      "查询语句": "(domain=\"kuaihuoyun.com\" || cert=\"kuaihuoyun.com\" || domain=\"wlhyos.cn\" || cert=\"wlhyos.cn\" || domain=\"wlhyos.com\" || cert=\"wlhyos.com\" || domain=\"56ctms.com\" || cert=\"56ctms.com\" || domain=\"xiaokuaikeji.com\" || cert=\"xiaokuaikeji.com\" || domain=\"zhihuiwuliu.org.cn\" || cert=\"zhihuiwuliu.org.cn\") && cert.is_match=true && cert.is_valid=true && cert.not_after.after=\"2024-01-01 00:00:00\" && cert.not_after.before=\"2026-08-30 18:17:49\""
     },
     {
       "题号": "M083-S008",
@@ -396,7 +396,7 @@
     },
     {
       "题号": "M099-S001",
-      "查询语句": "app=\"APACHE\" && server=\"Apache/2.4.49\""
+      "查询语句": "app=\"APACHE-HTTP_Server\""
     },
     {
       "题号": "M100-S001",
